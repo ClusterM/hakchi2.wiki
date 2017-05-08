@@ -134,3 +134,13 @@ Asiansteev fixed my terrible English :) Thanks!
 * Save-State Manager. It will help you to transfer save-states from NES Mini to PC and vice-versa as well as delete unwanted save-states. Remember that save-states will be remained in the system ever after game is deleted, so this tool is very usefull to cleanup your NES Mini and free some space.
 * FTP Server! It will be helpfull for advanced users, this tool allows to transfer any files from/to NES Mini using any FTP client. So you can easyly dump original games from NES Mini, edit some configs, etc. And it will help you to cleanup system. I'll update FAQ soon.
 * Telnet Server. It provides access to NES Mini's command line interface. Basic Linux knowledge required.
+
+2.17:
+* FTP server is much more compatible and stable now (chown, MLSD, MLST, MFMT commands)
+* Sorting feature for Save Manager
+* Support for ultra shitty cheap Classic Controller clones (custom kernel re-installation required), but hardware modification is required (pull-up resistors)
+* New mods included as examples for modders (checkout my mods guide: https://github.com/ClusterM/hakchi2/wiki/Modifications-and-modules-guide)
+* Finally installer and auto update, lol
+* Screenshot tool
+* More translations to different languages
+* Other fixes
