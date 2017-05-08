@@ -130,7 +130,19 @@ In any case it’s best not to lose the kernel image. It is stored in the “dum
 
 **Q: How can I update hakchi2 to a new version? I don’t want to lose my games, kernel image and settings.**
 
-**A:** Simply copy all files of the new version into the folder of the old version with replacement. Or just copy folders “dump”, “games” and "config" (or "config.ini" for old versions) from the old version to the new version folder.
+**A:** For portable version (distributed as .zip file) simply copy all files of the new version into the folder of the old version with replacement. Or just copy folders “dump”, “games” and "config" from the old version to the new version folder.
+
+For non-portable version (distributed as .exe file - web installer) update process it fully automatic. You will be asked to install new version when it's released.
+
+
+**Q: Where non-portable version stores files?**
+
+**A:** Non-portable version (distributed as .exe file - web installer) stores all files (kernel dump, configs, games, etc.) in the "My documents\hakchi2" folder. 
+
+
+**Q: How to migrate from portable version to non-portable version without losing settings and games? I want auto-update feature.**
+
+**A:** Install non-portable version and copy "dump", "config" and "games" folders to the "My documents\hakchi2" folder. 
 
 
 **Q: I missed my original kernel image :( Where I can find it?**
@@ -161,7 +173,7 @@ I made it. Just enable this hack in the menu.
 
 **Q: I want to upload games to my brother's/sister's/mother's/father's NES Mini on the same computer as the one I used to flash my NES. How can I do this?**
 
-**A:** hakchi2 is a portable application. The safest way is to extract hakchi2 to a second separate folder, and run hakchi2 from there. Doing so should allow you to backup kernel, and add games to a second NES Mini without needing to reinstall the driver.
+**A:** * If you are using a portable version of hakchi2, the safest way is to extract hakchi2 to a second separate folder, and run hakchi2 from there. Doing so should allow you to backup kernel, and add games to a second NES Mini without needing to reinstall the driver.
 99% safe way: just flash the custom kernel and sync games in same application. This shouldn't break anything, but I can't 100% guarantee it.
 
 
