@@ -144,3 +144,9 @@ Asiansteev fixed my terrible English :) Thanks!
 * Screenshot tool
 * More translations to different languages
 * Other fixes
+
+2.17d:
+* Bunch of minor bugfixes
+* New languages
+* Better compatibility for 3rd party controllers (again), try to reinstall custom kernel with this version if your controller is not working with hakchi2 but working fine on stock NES Mini
+* Updated NES games database
