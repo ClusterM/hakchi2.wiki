@@ -150,3 +150,13 @@ Asiansteev fixed my terrible English :) Thanks!
 * New languages
 * Better compatibility for 3rd party controllers (again), try to reinstall custom kernel with this version if your controller is not working with hakchi2 but working fine on stock NES Mini
 * Updated NES games database
+
+2.20:
+* **SNES** Classic Mini support.
+* Automatic ROM conversion to special SNES Classic Mini's format. ~75% of games are working fine. You can use [RetroArch mod](https://github.com/ClusterM/retroarch-clover/releases) for problem games.
+* For expert users: you can select SNES game and press Ctrl+Alt+E to show hidden Preset ID editor.
+* Individual profiles for different consoles, so you can use the same hakchi2 for both NES, SNES, Famicom and Super Famicom. You can select console type using "Settings menu".
+* 7-Zip compression support for all platforms and emulators. You can compress or decompress any game using only one checkbox.
+* Group operations. Now you can select multiple games in the main window, right click on them and do mass compression or mass cover downloading only for selected games. Hold control to select individual games.
+* For expert users: NAND dump, NAND-B dump and memboot features. Don't use it if you don't known what is it.
+* Some bugfixes and refactoring.
