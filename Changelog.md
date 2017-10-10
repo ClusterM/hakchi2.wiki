@@ -160,3 +160,11 @@ Asiansteev fixed my terrible English :) Thanks!
 * Group operations. Now you can select multiple games in the main window, right click on them and do mass compression or mass cover downloading only for selected games. Hold control to select individual games.
 * For expert users: NAND dump, NAND-B dump and memboot features. Don't use it if you don't known what is it.
 * Some bugfixes and refactoring.
+
+2.21b:
+* Better games compatibility for SNES Mini (updated database of preset IDs, better LoROM/HiROM detection).
+* Built in database of problem games, so hakchi2 will ask you to switch to 3rd party emulator automatically (e.g. [RetroArch](https://github.com/ClusterM/retroarch-clover/releases)).
+* Original games are not using extra memory space anymore, so we have some extra space for additional games (thanks to DanTheMan827!)
+* "remove_thumbnails" mod no longer slows down SNES Mini's startup (thanks to brian91292!)
+* Bundled with new mod "snes_custom_filters" which allows to disable scanlines in CRT mode or enable bilinear filter in 4:3 mode.
+* Bundled with new mod "extra_space".  This is experimental mod for SNES Mini which moves your save-states data to unused partition of NAND flash. This partition is only 50MB in size but it will free some space for games because SNES Mini's save-states are huge.
