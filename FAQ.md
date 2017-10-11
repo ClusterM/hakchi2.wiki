@@ -132,10 +132,12 @@ It's safe to continue in both cases.
 
 
 **Q: How to download box art for multiple games at once?**
+
 **A:** Select multiple games (you can hold Ctrl to select individual games), do right click and select "Download box art". It will first image on Google.
 
 
 **Q: How to compress/decompress multiple games at once?**
+
 **A:** Same here. Select multiple games (you can hold Ctrl to select individual games), do right click.
 
 
