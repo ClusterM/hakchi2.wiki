@@ -24,6 +24,7 @@ Second video: https://www.youtube.com/watch?v=ZJRx289keQ4 (also with English sub
 **Q: My PC can't detect my NES/SNES Mini! Why?**
 
 **A:** First of all, check Device Manager and find you console there. If you can't find it, it's hardware problem, try other cable/port. Otherwise make sure that driver is installed and working correctly. If it's not installed, try to disable Windows driver signature check or try to install driver using Zadig util: http://zadig.akeo.ie/
+
 If it was detected before but can't be detected now, make sure that you are NOT holding reset button when hakchi2 doesn't asks to do it. You need to hold reset only to flash kernel.
 
 
