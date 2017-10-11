@@ -217,7 +217,12 @@ Try to unpack the application and do everything again. Make sure that all files 
 **Q: Where I can find a list of all command line arguments for original emulator of NES Mini?**
 
 **A:** The internal emulator (it's named "kachikachi") of the NES Mini has many command line arguments. Seems like some of them are not working, but there is a full listing of "--help" output:
-[https://github.com/ClusterM/hakchi2/wiki/Command-line-arguments](https://github.com/ClusterM/hakchi2/wiki/Command-line-arguments)
+https://github.com/ClusterM/hakchi2/wiki/Command-line-arguments-(NES-Mini)
+
+
+**Q: Where I can find a list of all command line arguments for original emulator of SNES Mini?**
+
+**A:** https://github.com/ClusterM/hakchi2/wiki/Command-line-arguments-(SNES-Mini)
 
 
 **Q: How do I disable this weird epilepsy protection on NES Mini?**
