@@ -225,12 +225,17 @@ Try to unpack the application and do everything again. Make sure that all files 
 **A:** I think that it looks cool! But you can disable it. Just remove "--enable-armet" command line argument. Or you can disable it via the menu since version 2.09.
 
 
+**Q: What about other features? Music replacement? Custom skins?**
+
+**A:** hakchi/hakchi2 uses mod system. You can download and install "hmod" files as additional modules. Some modules are preinstalled, check "Modules" menu.
+
+
 **Q: How to create my own "hmod" modules?**
 
 **A:** I wrote a guide: https://github.com/ClusterM/hakchi2/wiki/Modifications-and-modules-guide
 
 
-**Q: Can I access NES Mini's internal file system and command line? It will help me create some cool mods!**
+**Q: Can I access NES/SNES Mini's internal file system and command line? It will help me create some cool mods!**
 
 **A:** Yes, I created clovershell-client for it: https://github.com/ClusterM/clovershell-client/releases
 
