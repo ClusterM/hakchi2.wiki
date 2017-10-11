@@ -267,7 +267,7 @@ Since version 2.16 all this functions are built in hakchi2, just check "Tools" m
 
 **A:** Create an issue on GitHub: https://github.com/ClusterM/hakchi2/issues
 
-Of course you can ask about it on some forums. But I can't read them all. Please use the link above if you want to let me know about this bug. Please do not report me about emulation bugs, hakchi2 is not emulator.
+Of course you can ask about it on some forums. But I can't read them all. Please use the link above if you want to let me know about this bug. Please do not report me about emulation bugs, hakchi2 is not emulator. Do not forget to say version number (internal, you can find it into about box). Do not report me about "some error" messages, please say me exact error text. You can use Ctrl+C to copy it.
 
 Also there is guide how to make good bugreport: https://github.com/ClusterM/hakchi2/wiki/If-you-have-any-problems
 
