@@ -101,6 +101,11 @@ But the shell is designed to show only 30 games and there are some issues with o
 Version 2.11 introduces a folder feature to avoid those problems. It's recommended to split you games in folders to show only 30-40 games per screen.
 
 
+**Q: Why my NES Mini lost some space available for games? I used to install X megabytes of games early but I can't know!
+
+**A:** Writable partition can be filled not only with games. First of all, check save-states using Save-States manager. Remove unwanted ones. Then check for installed mods. If you still can't find flash memory leak, use FTP Server (available since version 2.16) and check /var/lib folder - it contains all writable data. Maybe there are some unused large file. But think twice before deleting something. Remove them on your own risk. You can't brick your NES Mini that way but you can brick some settings or save-states.
+
+
 **Q: It says that the MD5 checksum is unknown when I'm trying to flash custom kenel! What I need to do?**
 
 **A:** There are two possible reasons:
@@ -116,14 +121,17 @@ It's safe to continue in both cases.
 **A:** By default hakchi2 using "Original games -> custom games in subfolders" scheme. It will use best way to sort games automatically. But you can select other folders scheme in Settings menu. Since version 2.12 you can create any custom folder structure using Folder Manager. It's possible to edit folder names, images, etc. It will be shown every time before games uploading if enabled.
 
 
-**Q: Why my NES Mini lost some space available for games? I used to install X megabytes of games early but I can't know!
-
-**A:** Writable partition can be filled not only with games. First of all, check save-states using Save-States manager. Remove unwanted ones. Then check for installed mods. If you still can't find flash memory leak, use FTP Server (available since version 2.16) and check /var/lib folder - it contains all writable data. Maybe there are some unused large file. But think twice before deleting something. Remove them on your own risk. You can't brick your NES Mini that way but you can brick some settings or save-states.
-
-
 **Q: How to use multiple console at once?**
 
 **A:** If you have different type consoles (NES/SNES/Famicom/Super Famicom), you can select it via Settings menu, hakchi2 stores separate profiles for different consoles, so you can easily keen different games and settings for different console. Also hakchi2 tries to detect console automatically on connect. 
+
+
+**Q: How to download box art for multiple games at once?**
+**A:** Select multiple games (you can hold Ctrl to select individual games), do right click and select "Download box art". It will first image on Google.
+
+
+**Q: How to compress/decompress multiple games at once?**
+**A:** Same here. Select multiple games (you can hold Ctrl to select individual games), do right click.
 
 
 **Q: What about non-Windows users?**
