@@ -30,7 +30,7 @@ If it was detected before but can't be detected now, make sure that you are NOT 
 
 **Q: Which games are supported on SNES/Super Famicom?**
 
-**A:** SNES Mini uses it's own ROM format, so usual .sfc/.smc ROMs must be converted first, hakchi2 will do it automatically. But only ~75% of games will work because SNES Mini's internal emulator was made to run only 21 games. For other games you can install and use 3rd party emulator (read below).
+**A:** SNES Mini uses it's own ROM format, so usual .sfc/.smc ROMs must be converted first, hakchi2 will do it automatically. But only ~75% of games will work correctly because SNES Mini's internal emulator was made to run only 21 games. For other games you can install and use 3rd party emulator (read below).
 
 
 **Q: Which games are supported on NES/Famicom?**
