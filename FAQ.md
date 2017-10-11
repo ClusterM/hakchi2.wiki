@@ -146,10 +146,9 @@ It's safe to continue in both cases.
 **A:** Mac users can use Parallels for virtualization. Linux users can use Wine.
 
 
-**Q: I got a weird error message, what I need to do?**
+**Q: I got "USB read/write error" or "exec timeout" error. What I need to do?**
 
-**A:** First of all, try to disable antivirus software.
-If you are still receiving a error message, follow this guide: https://github.com/ClusterM/hakchi2/wiki/If-you-have-any-problems
+**A:** Just try other USB port/cable.
 
 
 **Q: Can I brick my NES Mini?**
