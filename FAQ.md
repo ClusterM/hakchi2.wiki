@@ -30,7 +30,7 @@ If it was detected before but can't be detected now, make sure that you are NOT 
 
 **Q: Which games are supported on SNES/Super Famicom?**
 
-**A:** SNES Mini uses it's own ROM format, so usual .sfc/.smc ROMs must be converted first, hakchi2 will do it automatically. But only ~75% of games will work correctly because SNES Mini's internal emulator was made to run only 21 games. For other games you can install and use 3rd party emulator (read below).
+**A:** SNES Mini uses it's own ROM format for SNES games, so usual .sfc/.smc ROMs must be converted first, hakchi2 will do it automatically. But only ~75% of games will work correctly because SNES Mini's internal emulator was made to run only 21 games. For problem games you can install and use 3rd party emulator (read below).
 
 
 **Q: Which games are supported on NES/Famicom?**
@@ -77,7 +77,7 @@ Just download "retroarch_with_cores.zip", drag and drop it on hakchi2's window a
 
 **Q: I want to run game on RetroArch instead of original emulator, how to do it?**
 
-**A:** Select game, and edit "command line", just append "--retroarch" to the end of it, after space.
+**A:** Select game and edit "command line", just append "--retroarch" to the end of it, after space, without quotes.
 
 
 **Q: Where can I find a list of games with mappers for NES?**
@@ -101,6 +101,16 @@ But the shell is designed to show only 30 games and there are some issues with o
 Version 2.11 introduces a folder feature to avoid those problems. It's recommended to split you games in folders to show only 30-40 games per screen.
 
 
+**Q: It says that the MD5 checksum is unknown when I'm trying to flash custom kenel! What I need to do?**
+
+**A:** There are two possible reasons:
+
+* You have some unique unknown revision of NES Mini, please send your kernel dump in this case.
+* Some custom kernel already flashed.
+
+It's safe to continue in both cases.
+
+
 **Q: How does the folder feature work? I want other folders structure!**
 
 **A:** By default hakchi2 using "Original games -> custom games in subfolders" scheme. It will use best way to sort games automatically. But you can select other folders scheme in Settings menu. Since version 2.12 you can create any custom folder structure using Folder Manager. It's possible to edit folder names, images, etc. It will be shown every time before games uploading if enabled.
@@ -111,19 +121,9 @@ Version 2.11 introduces a folder feature to avoid those problems. It's recommend
 **A:** Writable partition can be filled not only with games. First of all, check save-states using Save-States manager. Remove unwanted ones. Then check for installed mods. If you still can't find flash memory leak, use FTP Server (available since version 2.16) and check /var/lib folder - it contains all writable data. Maybe there are some unused large file. But think twice before deleting something. Remove them on your own risk. You can't brick your NES Mini that way but you can brick some settings or save-states.
 
 
-**Q: Will it work with the Japanese Famicom Mini and Super Famicom Mini too?**
-
-**A:** Yes. You can select the console type in the menu. It will be autodetected since version 2.14.
-
-
-**Q: Will it work with the Japanese Famicom Mini and Super Famicom Mini too?**
-
-**A:** Yes. You can select the console type in the menu. It will be autodetected since version 2.14.
-
-
 **Q: How to use multiple console at once?**
 
-**A:** If you have different console type (NES/SNES/Famicom/Super Famicom), you can select it via Settings menu, hakchi2 stores separate profiles for different consoles, so you can easily keen different games and settings for different console. Also hakchi2 tries to autodetect console on connect. 
+**A:** If you have different type consoles (NES/SNES/Famicom/Super Famicom), you can select it via Settings menu, hakchi2 stores separate profiles for different consoles, so you can easily keen different games and settings for different console. Also hakchi2 tries to detect console automatically on connect. 
 
 
 **Q: What about non-Windows users?**
@@ -135,16 +135,6 @@ Version 2.11 introduces a folder feature to avoid those problems. It's recommend
 
 **A:** First of all, try to disable antivirus software.
 If you are still receiving a error message, follow this guide: https://github.com/ClusterM/hakchi2/wiki/If-you-have-any-problems
-
-
-**Q: It says that the MD5 checksum is unknown when I'm trying to flash custom kenel! What I need to do?**
-
-**A:** There are two possible reasons:
-
-* You have some unique unknown revision of NES Mini.
-* Some custom kernel already flashed.
-
-It's safe to continue in both cases.
 
 
 **Q: Can I brick my NES Mini?**
