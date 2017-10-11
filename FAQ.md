@@ -106,7 +106,7 @@ But the shell is designed to show only 30 games and there are some issues with o
 Version 2.11 introduces a folder feature to avoid those problems. It's recommended to split you games in folders to show only 30-40 games per screen.
 
 
-**Q: Why my NES Mini lost some space available for games? I used to install X megabytes of games early but I can't know!
+**Q: Why my NES Mini lost some space available for games? I used to install X megabytes of games early but I can't know!**
 
 **A:** Writable partition can be filled not only with games. First of all, check save-states using Save-States manager. Remove unwanted ones. Then check for installed mods. If you still can't find flash memory leak, use FTP Server (available since version 2.16) and check /var/lib folder - it contains all writable data. Maybe there are some unused large file. But think twice before deleting something. Remove them on your own risk. You can't brick your NES Mini that way but you can brick some settings or save-states.
 
