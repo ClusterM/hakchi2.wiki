@@ -1,6 +1,6 @@
 **Q: What is it?**
 
-**A:** This application can add more games to your Nintendo Classic Mini. All you need is to connect it to PC via microUSB cable. No soldering, no disassembling.
+**A:** This application can add more games to your Nintendo Classic Mini console: NES, Famicom, SNES or Super Famicom. All you need is to connect it to PC via microUSB cable. No soldering, no disassembling.
 
 
 **Q: So you were the first to hack the NES Classic Mini?**
@@ -10,7 +10,7 @@
 
 **Q: How do I use the tool?**
 
-**A:** Basically you just need to unpack it somewhere on your hard-drive (installation is not required), run it, press “Add more games”, select some game ROMs and press “Synchronize”. The application will guide you through this process.
+**A:** Basically you just need to run this application, press “Add more games”, select some game ROMs and press “Synchronize”. The application will guide you through this process.
 
 
 **Q: How is it working?**
@@ -20,7 +20,19 @@
 Also you can watch video about hakchi2 creation: https://www.youtube.com/watch?v=ApHI_hPv2z4 (enable English subtitles).
 Second video: https://www.youtube.com/watch?v=ZJRx289keQ4 (also with English subtitles).
 
-**Q: Which games are supported?**
+
+**Q: My PC can't detect my NES/SNES Mini! Why?**
+
+**A:** First of all, check Device Manager and find you console there. If you can't find it, it's hardware problem, try other cable/port. Otherwise make sure that driver is installed and working correctly. If it's not installed, try to disable Windows driver signature check or try to install driver using Zadig util: http://zadig.akeo.ie/
+If it was detected before but can't be detected now, make sure that you are NOT holding reset button when hakchi2 doesn't asks to do it. You need to hold reset only to flash kernel.
+
+
+**Q: Which games are supported on SNES/Super Famicom?**
+
+**A:** SNES Mini uses it's own ROM format, so usual .sfc/.smc ROMs must be converted first, hakchi2 will do it automatically. But only ~75% of games will work because SNES Mini's internal emulator was made to run only 21 games. For other games you can install and use 3rd party emulator (read below).
+
+
+**Q: Which games are supported on NES/Famicom?**
 
 **A:** If you just want to enable support for near all games, read the next question. But if you want to satisfy your curiosity and thirst for knowledge... First of all, it depends on game's mapper. Mapper is hardware stored inside game cartridge, so emulator must emulate not only NES/Famicom hardware but mapper (cartridge's hardware) too. But there are hundreds of different mappers, many pirate/unlicensed mappers are not discovered ant documented at all. But NES Mini's emulator can emulate most popular mappers. My hakchi2 detects unsupported mapper automatically and will warn you. It still can add unsupported ROMs but the games likely will not work without additional modding.
 
@@ -55,38 +67,42 @@ Those games will be automatically patched since version 2.09. Please feel free t
 Also it's possible to install 3rd-party emulator.
 
 
-**Q: Hey! I know that NES Mini can run those unsupported games with other mappers. Also I know that it can run games for other consoles like SNES, GBA and ever N64!**
+**Q: Hey! I know that NES/SNES Mini can run those unsupported games. Also I know that it can run games for other consoles like GBA, Genesis and ever N64!**
 
 **A:** It's true. Since version 2.09 it's possible to install user mods and other emulators. There is our project with RetroArch emulator module: https://github.com/ClusterM/retroarch-clover/releases
 
 Just download "retroarch_with_cores.zip", drag and drop it on hakchi2's window and follow instructions. You can find more info on RetroArch's repo: https://github.com/ClusterM/retroarch-clover/
 
 
-**Q: Where can I find a list of games with mappers?**
+**Q: I want to run game on RetroArch instead of original emulator, how to do it?**
+
+**A:** Select game, and edit "command line", just append "--retroarch" to the end of it, after space.
+
+
+**Q: Where can I find a list of games with mappers for NES?**
 
 **A:** http://bootgod.dyndns.org:7777 and http://tuxnes.sourceforge.net/nesmapper.txt
 
 
 **Q: Can I play European/PAL games?**
 
-**A:** NES Mini's default emulator can emulate only NTSC NES. There is a command line argument to enable PAL emulation, but it’s not working for some reason. All European NES Minis actually the same as USA versions, so they are running NTSC versions of games. So you can not play all PAL games, and NTSC games will run faster. Use “(U)” and “(J)” ROMs if possible. But of course 3rd-party emulators can emulate PAL.
+**A:** NES/SNES Mini's default emulator can emulate only NTSC NES. All European NES/SNES Minis actually the same as USA versions, so they are running NTSC versions of games. So you many PAL games will not work correctly. It's highly recommended to use “(U)” and “(J)” ROMs if possible. But of course 3rd-party emulators can emulate PAL.
 
 
-**Q: How many games can be uploaded to NES Mini?**
+**Q: How many games can be uploaded to NES/SNES Mini?**
 
-**A:** Writable partition of NES Mini is 384 megabytes in size. It contains save-states, settings and all data installed using hakchi. So max free space varies and depends on many factors. Version 2.15 introduces memory calculator. It can show real available memory space using this formul**A:** *[current free space] **+** [size of installed games] **-** [reserved 10MB]*
-Don't be very greedy - leave some free space for save-states and mods, that's why hakchi2 requires to leave at least 10MB free.
+**A:** Writable partition of NES Mini is 384 megabytes in size, writable partition of SNES Mini is 290MB. It contains save-states, settings and all data installed using hakchi. So max free space varies and depends on many factors. Version 2.15 introduces memory calculator. It can show real available memory space using this formula: *[current free space] **+** [size of installed games] **-** [reserved]*. [reserved] space is 10MB on NES mini and 30MB on SNES Mini (because SNES Mini's save-states are huge). Don't be very greedy - leave some free space for save-states. Also you can install "extra_space" mod on SNES Mini to move your save-states to other unused 50MB partition, it will decrease [reserved] space to 5MB.
 
 But the shell is designed to show only 30 games and there are some issues with other numbers of games:
 * The thumbnail bar at the bottom of screen can show only ~45 covers. Other covers will be drawn beyond bounds of the screen.
-* The shell can show up to ~90 games but it can't allocate enough RAM to show game covers and save-state screenshots. So more games on screen means less save-states.
+* The shell can show up to ~90 games on NES Mini and only ~50 games on SNES Mini without glitches, otherwise you'll get some C8/C9 errors.
 * Having too few games causes problems, too. There are should be at least 12 games in the menu to show them without glitches.
-Version 2.11 introduces a folder feature to avoid those problems.
+Version 2.11 introduces a folder feature to avoid those problems. It's recommended to split you games in folders to show only 30-40 games per screen.
 
 
-**Q: How does the folder feature work?**
+**Q: How does the folder feature work? I want other folders structure!**
 
-**A:** Since version 2.12 you can create any custom folder structure using Folder Manager. It's possible to edit folder names, images, etc. But it's recommended to limit games to 30 per page/folder if you want to keep save-state feature fully functional.
+**A:** By default hakchi2 using "Original games -> custom games in subfolders" scheme. It will use best way to sort games automatically. But you can select other folders scheme in Settings menu. Since version 2.12 you can create any custom folder structure using Folder Manager. It's possible to edit folder names, images, etc. It will be shown every time before games uploading if enabled.
 
 
 **Q: Why my NES Mini lost some space available for games? I used to install X megabytes of games early but I can't know!
@@ -94,14 +110,19 @@ Version 2.11 introduces a folder feature to avoid those problems.
 **A:** Writable partition can be filled not only with games. First of all, check save-states using Save-States manager. Remove unwanted ones. Then check for installed mods. If you still can't find flash memory leak, use FTP Server (available since version 2.16) and check /var/lib folder - it contains all writable data. Maybe there are some unused large file. But think twice before deleting something. Remove them on your own risk. You can't brick your NES Mini that way but you can brick some settings or save-states.
 
 
-**Q: Will it work with the Famicom Mini too?**
+**Q: Will it work with the Japanese Famicom Mini and Super Famicom Mini too?**
 
 **A:** Yes. You can select the console type in the menu. It will be autodetected since version 2.14.
 
 
-**Q: I can’t install the driver!**
+**Q: Will it work with the Japanese Famicom Mini and Super Famicom Mini too?**
 
-**A:** If you are using Windows Vista, 7, 8 or 10, disable driver signature verification (Google it) and try again. Also try to use Zadig driver installer: http://zadig.akeo.ie/
+**A:** Yes. You can select the console type in the menu. It will be autodetected since version 2.14.
+
+
+**Q: How to use multiple console at once?**
+
+**A:** If you have different console type (NES/SNES/Famicom/Super Famicom), you can select it via Settings menu, hakchi2 stores separate profiles for different consoles, so you can easily keen different games and settings for different console. Also hakchi2 tries to autodetect console on connect. 
 
 
 **Q: What about non-Windows users?**
@@ -115,13 +136,14 @@ Version 2.11 introduces a folder feature to avoid those problems.
 If you are still receiving a error message, follow this guide: https://github.com/ClusterM/hakchi2/wiki/If-you-have-any-problems
 
 
-**Q: It says that the MD5 checksum is unknown! What I need to do?**
+**Q: It says that the MD5 checksum is unknown when I'm trying to flash custom kenel! What I need to do?**
 
 **A:** There are two possible reasons:
 
-* You have some unique unknown revision of NES Mini. Please send me your MD5 checksum is this case. You can continue flashing custom kernel on your own risk.
-* You are not using hakchi2 for the first time with this NES Mini (for example, you used it on another PC) and your kernel is already patched. Therefore it will have an unknown MD5. It’s safe to continue in this case.
-In any case it’s best not to lose the kernel image. It is stored in the “dump” folder. Back it up somewhere. But don’t worry if you still lost it. This kernel image is near the same for all NES Minis.
+* You have some unique unknown revision of NES Mini.
+* Some custom kernel already flashed.
+
+It's safe to continue in both cases.
 
 
 **Q: Can I brick my NES Mini?**
@@ -133,7 +155,7 @@ In any case it’s best not to lose the kernel image. It is stored in the “dum
 
 **A:** For portable version (distributed as .zip file) simply copy all files of the new version into the folder of the old version with replacement. Or just copy folders “dump”, “games” and "config" from the old version to the new version folder.
 
-For non-portable version (distributed as .exe file - web installer) update process it fully automatic. You will be asked to install new version when it's released.
+For non-portable version (distributed as .exe file - web installer) update process is fully automatic. You will be asked to install new version when it's released.
 
 
 **Q: Where non-portable version stores files?**
@@ -151,20 +173,20 @@ For non-portable version (distributed as .exe file - web installer) update proce
 **A:** You can easily find it on torrent trackers.
 
 
-**Q: Can I turn my NES Mini into Famicom Mini? And vice-versa?
+**Q: Can I turn my NES Mini into Famicom Mini? Or ever SNES Mini? And vice-versa?
 
-**A:** Yes, but you need firmware of this console. You can find it on torrent trackers too.
+**A:** Yes, but you need image of NAND-B partition of this console. You can find it on torrent trackers too. Or you can dump it on your own using "dump NAND-B feature" in Kernel menu. Just store this file as /var/lib/hakchi/firmware/*any-name*.hsqs using FTP and restart your console.
 
 
 **Q: Some games are displayed with an incorrect name; some characters are missing. Why?**
 
-**A:** The NES Mini doesn’t contain some characters in its font, but I created my own font. Don’t forget to enable it in the “Settings” menu (enabled by default).
+**A:** The NES/SNES Mini doesn’t contain some characters in its font, but I created my own font. Don’t forget to enable it in the “Settings” menu (enabled by default).
 
 
 **Q: Can you modify emulator so the combination of buttons on gamepad will trigger reset?**
 
 **A:** I̶t̶ ̶i̶s̶ ̶p̶o̶s̶s̶i̶b̶l̶e̶ ̶i̶n̶ ̶t̶h̶e̶o̶r̶y̶ ̶b̶u̶t̶ ̶n̶e̶e̶d̶ ̶t̶o̶ ̶d̶i̶s̶a̶s̶s̶e̶m̶b̶l̶e̶ ̶b̶i̶n̶a̶r̶y̶ ̶o̶f̶ ̶e̶m̶u̶l̶a̶t̶o̶r̶.̶ ̶I̶ ̶h̶a̶v̶e̶ ̶n̶o̶t̶ ̶s̶o̶ ̶m̶u̶c̶h̶ ̶s̶k̶i̶l̶l̶.̶
-I made it. Just enable this hack in the menu.
+I made it. Just enable this hack in the menu, you can select any button combination.
 
 
 **Q: Can I use save-states on added games?**
@@ -174,13 +196,12 @@ I made it. Just enable this hack in the menu.
 
 **Q: I want to upload games to my brother's/sister's/mother's/father's NES Mini on the same computer as the one I used to flash my NES. How can I do this?**
 
-**A:** If you are using a portable version of hakchi2, the safest way is to extract hakchi2 to a second separate folder, and run hakchi2 from there. Doing so should allow you to backup kernel, and add games to a second NES Mini without needing to reinstall the driver.
-99% safe way: just flash the custom kernel and sync games in same application. This shouldn't break anything, but I can't 100% guarantee it.
+**A:** 99% safe way: just flash the custom kernel and sync games in the same application. This shouldn't break anything, but I can't 100% guarantee it.
 
 
 **Q: How do I delete a game?**
 
-**A:** If you want to delete game from the NES Mini, uncheck it in the list of games. If you want to delete it from the hakchi2 list, right click on the game and select "Delete".
+**A:** If you want to delete game from the NES/SNES Mini, uncheck it in the list of games. If you want to delete it from the hakchi2 list, right click on the game and select "Delete".
 
 
 **Q: Stop... You are uploading to NES Mini .nes files in iNES format which was developed by authors of the first NES emulators... So Nintendo is officially using stuff developed by pirates?**
@@ -188,19 +209,19 @@ I made it. Just enable this hack in the menu.
 **A:** Yes. And probably they are using pirated copies of their own games %)
 
 
-**Q: I just got a black screen. My NES Mini is not working anymore! Can you help me?**
+**Q: I just got a black screen. My NES/SNES Mini is not working anymore! Can you help me?**
 
 **A:** Don't panic. Just flash the original kernel back. Everything should work again.
 Try to unpack the application and do everything again. Make sure that all files in place and not corrupted.
 
 
-**Q: Where I can find a list of all command line arguments for original emulator?**
+**Q: Where I can find a list of all command line arguments for original emulator of NES Mini?**
 
 **A:** The internal emulator (it's named "kachikachi") of the NES Mini has many command line arguments. Seems like some of them are not working, but there is a full listing of "--help" output:
 [https://github.com/ClusterM/hakchi2/wiki/Command-line-arguments](https://github.com/ClusterM/hakchi2/wiki/Command-line-arguments)
 
 
-**Q: How do I disable this weird epilepsy protection?**
+**Q: How do I disable this weird epilepsy protection on NES Mini?**
 
 **A:** I think that it looks cool! But you can disable it. Just remove "--enable-armet" command line argument. Or you can disable it via the menu since version 2.09.
 
@@ -220,7 +241,7 @@ Since version 2.16 all this functions are built in hakchi2, just check "Tools" m
 
 **Q: What is "clover"? You are using this word everywhere!**
 
-**A:** It's internal code name for NES Classic Mini. That's why NES Mini's model no. is "CLV-001". And controller is actually called "clovercon".
+**A:** It's internal code name for NES/SNES Classic Mini. That's why NES Mini's model no. is "CLV-001". And controller is actually called "clovercon".
 
 
 **Q: How do I uninstall it?**
@@ -234,12 +255,7 @@ Since version 2.16 all this functions are built in hakchi2, just check "Tools" m
 
 Of course you can ask about it on some forums. But I can't read them all. Please use the link above if you want to let me know about this bug. Please do not report me about emulation bugs, hakchi2 is not emulator.
 
-Also there is guide how to make good bugreport: you
-
-
-**Q: Have you planned some other cool features?**
-
-**A:** I want to do only one more thing - totally rework interface. I want to combine main window and Folder Manager, allow to select multiple games for some group operations, filter/sort games by platform. Actually I'm not so good at GUI design and I need some help.
+Also there is guide how to make good bugreport: https://github.com/ClusterM/hakchi2/wiki/If-you-have-any-problems
 
 
 **Q: Your English is awful! Can we do something about it?**
