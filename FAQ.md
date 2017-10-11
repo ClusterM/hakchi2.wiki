@@ -21,6 +21,11 @@ Also you can watch video about hakchi2 creation: https://www.youtube.com/watch?v
 Second video: https://www.youtube.com/watch?v=ZJRx289keQ4 (also with English subtitles).
 
 
+**Q: Where can I get games?**
+
+**A:** Dump them from cartridges you bought :) Or use Google. It's not legit to share games.
+
+
 **Q: My PC can't detect my NES/SNES Mini! Why?**
 
 **A:** First of all, check Device Manager and find you console there. If you can't find it, it's hardware problem, try other cable/port. Otherwise make sure that driver is installed and working correctly. If it's not installed, try to disable Windows driver signature check or try to install driver using Zadig util: http://zadig.akeo.ie/
