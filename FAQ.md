@@ -141,6 +141,11 @@ It's safe to continue in both cases.
 **A:** Same here. Select multiple games (you can hold Ctrl to select individual games), do right click.
 
 
+**Q: How do I delete a game?**
+
+**A:** If you want to delete game from the NES/SNES Mini, uncheck it in the list of games. If you want to delete it from the hakchi2 list, right click on the game and select "Delete".
+
+
 **Q: What about non-Windows users?**
 
 **A:** Mac users can use Parallels for virtualization. Linux users can use Wine.
@@ -154,6 +159,12 @@ It's safe to continue in both cases.
 **Q: Can I brick my NES Mini?**
 
 **A:** It’s pretty hard to brick it. You can always flash the original kernel back (via the menu). Even if your flashing process was terminated for some reason you just can do it again. But flash memory can typically handle only 100,000 erase cycles for any sector.
+
+
+**Q: I just got a black screen. My NES/SNES Mini is not working anymore! Can you help me?**
+
+**A:** Don't panic. Just flash the original kernel back. Everything should work again.
+Try to unpack the application and do everything again. Make sure that all files in place and not corrupted.
 
 
 **Q: How can I update hakchi2 to a new version? I don’t want to lose my games, kernel image and settings.**
@@ -204,20 +215,9 @@ I made it. Just enable this hack in the menu, you can select any button combinat
 **A:** 99% safe way: just flash the custom kernel and sync games in the same application. This shouldn't break anything, but I can't 100% guarantee it.
 
 
-**Q: How do I delete a game?**
-
-**A:** If you want to delete game from the NES/SNES Mini, uncheck it in the list of games. If you want to delete it from the hakchi2 list, right click on the game and select "Delete".
-
-
 **Q: Stop... You are uploading to NES Mini .nes files in iNES format which was developed by authors of the first NES emulators... So Nintendo is officially using stuff developed by pirates?**
 
 **A:** Yes. And probably they are using pirated copies of their own games %)
-
-
-**Q: I just got a black screen. My NES/SNES Mini is not working anymore! Can you help me?**
-
-**A:** Don't panic. Just flash the original kernel back. Everything should work again.
-Try to unpack the application and do everything again. Make sure that all files in place and not corrupted.
 
 
 **Q: Where I can find a list of all command line arguments for original emulator of NES Mini?**
