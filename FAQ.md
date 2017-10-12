@@ -107,6 +107,7 @@ Version 2.11 introduces a folder feature to avoid those problems. It's recommend
 
 
 **Q: Why I get error C8 whey trying to power off console?**
+
 **A:** Seems like previous questions contains answer.
 
 
