@@ -101,9 +101,13 @@ Just download "retroarch_with_cores.zip", drag and drop it on hakchi2's window a
 
 But the shell is designed to show only 30 games and there are some issues with other numbers of games:
 * The thumbnail bar at the bottom of screen can show only ~45 covers. Other covers will be drawn beyond bounds of the screen.
-* The shell can show up to ~90 games on NES Mini and only ~50 games on SNES Mini without glitches, otherwise you'll get some C8/C9 errors.
+* The shell can show up to ~90 games on NES Mini and only ~50 games on SNES Mini without glitches, otherwise you'll get some C8 errors.
 * Having too few games causes problems, too. There are should be at least 12 games in the menu to show them without glitches.
 Version 2.11 introduces a folder feature to avoid those problems. It's recommended to split you games in folders to show only 30-40 games per screen.
+
+
+**Q: Why I get error C8 whey trying to power off console?**
+**A:** Seems like previous questions contains answer.
 
 
 **Q: Why my NES Mini lost some space available for games? I used to install X megabytes of games early but I can't know!**
