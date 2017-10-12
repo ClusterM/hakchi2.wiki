@@ -168,3 +168,12 @@ Asiansteev fixed my terrible English :) Thanks!
 * "remove_thumbnails" mod no longer slows down SNES Mini's startup (thanks to brian91292!)
 * Bundled with new mod "snes_custom_filters" which allows to disable scanlines in CRT mode or enable bilinear filter in 4:3 mode.
 * Bundled with new mod "extra_space".  This is experimental mod for SNES Mini which moves your save-states data to unused partition of NAND flash. This partition is only 50MB in size but it will free some space for games because SNES Mini's save-states are huge.
+
+2.21c:
+* Altered free space calculation.
+* Minor fixes for mods, "extra_space" mod is more safe now.
+* "Turbo A/B" hack working correctly now.
+* Scripts autoupdate, so you don't need to reflash custrom kernel after every update.
+* Updated translations, added Portuguese (Brazil).
+* Force NTSC patching for SNES games is removed.
+* Tiny fixes.
