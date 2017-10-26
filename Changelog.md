@@ -177,3 +177,8 @@ Asiansteev fixed my terrible English :) Thanks!
 * Updated translations, added Portuguese (Brazil).
 * Force NTSC patching for SNES games is removed.
 * Tiny fixes.
+
+2.21f:
+* Screenshots without tearing (thanks to DanTheMan827!)
+* Slowdown fix.
+* Other tiny fixes.
