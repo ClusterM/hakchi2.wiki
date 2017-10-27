@@ -153,7 +153,7 @@ It's safe to continue in both cases.
 
 **Q: What about non-Windows users?**
 
-**A:** Mac users can use Parallels for virtualization. Linux users can use Wine.
+**A:** Mac users can use Parallels for virtualization. Linux users can use Wine, but as of writing USB passthrough is not supported in Wine, thus actual connection to the Mini Classics is not possible.
 
 
 **Q: I got "USB read/write error" or "exec timeout" error. What I need to do?**
