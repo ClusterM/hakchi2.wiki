@@ -133,7 +133,7 @@ It's safe to continue in both cases.
 
 **Q: How to use multiple console at once?**
 
-**A:** If you have different type consoles (NES/SNES/Famicom/Super Famicom), you can select it via Settings menu, hakchi2 stores separate profiles for different consoles, so you can easily keen different games and settings for different console. Also hakchi2 tries to detect console automatically on connect. 
+**A:** If you have different type consoles (NES/SNES/Famicom/Super Famicom), you can select it via Settings menu, hakchi2 stores separate profiles for different consoles, so you can easily keep different games and settings for different console. Also hakchi2 tries to detect console automatically on connect. 
 
 
 **Q: How to download box art for multiple games at once?**
