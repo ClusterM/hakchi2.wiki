@@ -194,7 +194,7 @@ For non-portable version (distributed as .exe file - web installer) update proce
 **A:** You can easily find it on torrent trackers.
 
 
-**Q: Can I turn my NES Mini into Famicom Mini? Or ever SNES Mini? And vice-versa?
+**Q: Can I turn my NES Mini into Famicom Mini? Or ever SNES Mini? And vice-versa?**
 
 **A:** Yes, but you need image of NAND-B partition of this console. You can find it on torrent trackers too. Or you can dump it on your own using "dump NAND-B feature" in Kernel menu. Just store this file as /var/lib/hakchi/firmware/*any-name*.hsqs using FTP and restart your console.
 
