@@ -29,3 +29,5 @@ To sync games connect your USB drive to PC. It must be formatted to FAT32 or NTF
 In next dialog select your USB drive, press OK and wait.
 
 Now you can connect USB drive to NES/SNES Mini using OTG cable. It should work. Please note that first boot time after sync can be much longer.
+
+Optionally you can create "saves" folder inside "hakchi" folder on your USB drive, so all save-states and configs will be saved there.
