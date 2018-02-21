@@ -20,11 +20,11 @@ Now you can disconnect NES/SNES Mini from PC. From this point you need to connec
 
 Add/select/customize games as usual. Now you can ignore progress bar in the bottom. You can add as many games as you want, the only limit is the size of your USB drive.
 
-![Games size](http://clusterrr.com/dump/hakchi2_games_size.png)
+![Games size](http://clusterrr.com/dump/hakchi2_games_size2.png)
 
 To sync games connect your USB drive to PC. It must be formatted to FAT32 or NTFS. NTFS is better but FAT32 driver is more stable. Then click on "Sync games" button while holding shift key.
 
-![Sync USB](http://clusterrr.com/dump/hakchi2_sync_usb.png)
+![Sync USB](http://clusterrr.com/dump/hakchi2_sync_usb2.png)
 
 In next dialog select your USB drive, press OK and wait.
 
