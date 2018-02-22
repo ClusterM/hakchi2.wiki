@@ -2,7 +2,11 @@ Since version 2.30 you can now turn your SNES Mini into a NES Mini/Famicom Mini 
 
 ![Multiboot](http://clusterrr.com/dump/hakchi2_multiboot.jpg)
 
-It's easy to do. First of all, you need the firmware image (NAND-B partition image) of the target console (don't confuse this with the kernel image!). So if you want to boot the NES Mini image on a SNES Mini you will need the firmware image of an NES Mini. Usually it has the "**.hsqs**" extension. It's not legit to share it on the net because it contains games and other copyrighted data. You can dump it yourself using the “**Dump decrypted NAND-B partition**" command in Kernel menu.
+It's easy to do.  First of all, if you just updated to version 2.30, make sure that you installed latest custom kernel:
+
+![Custom kernel](http://clusterrr.com/dump/hakchi2_custom_kernel.png)
+
+Also you need the firmware image (NAND-B partition image) of the target console (don't confuse this with the kernel image!). So if you want to boot the NES Mini image on a SNES Mini you will need the firmware image of an NES Mini. Usually it has the "**.hsqs**" extension. It's not legit to share it on the net because it contains games and other copyrighted data. You can dump it yourself using the “**Dump decrypted NAND-B partition**" command in Kernel menu.
 
 ![Dumping NAND-B](http://clusterrr.com/dump/dump_nandb.png)
 
