@@ -182,3 +182,11 @@ Asiansteev fixed my terrible English :) Thanks!
 * Screenshots without tearing (thanks to DanTheMan827!)
 * Slowdown fix.
 * Other tiny fixes.
+
+2.30:
+* New hakchi from madmonkey and team (with some modifications)
+* NES/SNES/Famicom multiboot support (check this guide: https://github.com/ClusterM/hakchi2/wiki/Multiboot-guide)
+* USB storage support (check this guide: https://github.com/ClusterM/hakchi2/wiki/USB-storage-guide)
+* New font, more characters for Japanese users
+* Some enhancement and optimization
+* Many bugfixes
