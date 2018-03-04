@@ -111,6 +111,11 @@ Version 2.11 introduces a folder feature to avoid those problems. It's recommend
 **A:** Seems like previous questions contains answer.
 
 
+**Q: Can I extend memory somehow?**
+
+**A:** Yes, you can use external USB storage, check this guide: https://github.com/ClusterM/hakchi2/wiki/Multiboot-guide
+
+
 **Q: Why my NES Mini lost some space available for games? I used to install X megabytes of games early but I can't know!**
 
 **A:** Writable partition can be filled not only with games. First of all, check save-states using Save-States manager. Remove unwanted ones. Then check for installed mods. If you still can't find flash memory leak, use FTP Server (available since version 2.16) and check /var/lib folder - it contains all writable data. Maybe there are some unused large file. But think twice before deleting something. Remove them on your own risk. You can't brick your NES Mini that way but you can brick some settings or save-states.
@@ -196,8 +201,7 @@ For non-portable version (distributed as .exe file - web installer) update proce
 
 **Q: Can I turn my NES Mini into Famicom Mini? Or ever SNES Mini? And vice-versa?**
 
-**A:** Yes, but you need image of NAND-B partition of this console. You can find it on torrent trackers too. Or you can dump it on your own using "dump NAND-B feature" in Kernel menu. Just store this file as /var/lib/hakchi/firmware/*any-name*.hsqs using FTP and restart your console.
-
+**A:** Yes, there is guide: https://github.com/ClusterM/hakchi2/wiki/Multiboot-guide
 
 **Q: Some games are displayed with an incorrect name; some characters are missing. Why?**
 
