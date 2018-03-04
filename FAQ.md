@@ -113,7 +113,7 @@ Version 2.11 introduces a folder feature to avoid those problems. It's recommend
 
 **Q: Can I extend memory somehow?**
 
-**A:** Yes, you can use external USB storage, check this guide: https://github.com/ClusterM/hakchi2/wiki/Multiboot-guide
+**A:** Yes, you can use external USB storage, check this guide: https://github.com/ClusterM/hakchi2/wiki/USB-storage-guide
 
 
 **Q: Why my NES Mini lost some space available for games? I used to install X megabytes of games early but I can't know!**
