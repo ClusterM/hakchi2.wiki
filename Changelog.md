@@ -190,3 +190,8 @@ Asiansteev fixed my terrible English :) Thanks!
 * New font, more characters for Japanese users
 * Some enhancement and optimization
 * Many bugfixes
+
+2.31:
+* "Can't unpack ramdisk" fixed (finally! sorry about that)
+* USB storage with NTFS now working correctly.
+* Added MD5 for new re-released NES Mini.
